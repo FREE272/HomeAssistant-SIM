@@ -197,7 +197,7 @@ async def test_failed_future_calendar_fetch_notifies_and_success_dismisses(
 async def test_midnight_recalculates_without_network(
     hass, setup_entry, sim_api, freezer
 ):
-    from pytest_homeassistant_custom_component.common import async_fire_time_changed
+    from pytest_homeassistant.common import async_fire_time_changed
 
     freezer.move_to(datetime(2026, 10, 10, 23, 59, tzinfo=dt_util.DEFAULT_TIME_ZONE))
     with patch(
