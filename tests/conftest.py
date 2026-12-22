@@ -4,7 +4,7 @@ from datetime import date
 from unittest.mock import patch
 
 import pytest
-from pytest_homeassistant_custom_component.common import MockConfigEntry
+from pytest_homeassistant.common import MockConfigEntry
 
 from custom_components.sim_waste_collection_schedule.api import Collection, Route
 from custom_components.sim_waste_collection_schedule.const import DOMAIN
@@ -22,11 +22,6 @@ COLLECTIONS = (
     Collection(date(2026, 11, 3), "Papir/plast"),
     Collection(date(2026, 11, 17), "Glas/metall B"),
 )
-
-
-@pytest.fixture(autouse=True)
-def custom_integrations(enable_custom_integrations):
-    """Allow loading custom_components in the real HA test harness."""
 
 
 @pytest.fixture

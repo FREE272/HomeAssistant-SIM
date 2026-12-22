@@ -2,7 +2,7 @@
 
 from unittest.mock import patch
 
-from pytest_homeassistant_custom_component.common import MockConfigEntry
+from pytest_homeassistant.common import MockConfigEntry
 
 from custom_components.sim_waste_collection_schedule.api import SimConnectionError
 from custom_components.sim_waste_collection_schedule.const import DOMAIN
